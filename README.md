@@ -1,165 +1,247 @@
+&#x20;\<div align="center">
 
-<div align="center">
+\<!-- ================= HEADER ================= -->
 
-  <!-- Animated Header -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2500&pause=800&color=4FD1FF&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Dina+Rosita+%F0%9F%91%8B;Web+Developer+%F0%9F%92%BB;Turning+Ideas+Into+Digital+Reality+%E2%9C%A8;Code.+Create.+Innovate.+Repeat.+%F0%9F%9A%80" alt="Typing SVG" />
+\<img src="[https://capsule-render.vercel.app/api?type=venom&color=0:00D9FF,50:6366F1,100\:A855F7&height=200&section=header&text=DINA%20ROSITA&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=WEB%20DEVELOPER%20%7C%20CREATIVE%20CODER&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=venom\&color=0:00D9FF,50:6366F1,100\:A855F7\&height=200\&section=header\&text=DINA%20ROSITA\&fontSize=50\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=WEB%20DEVELOPER%20%7C%20CREATIVE%20CODER\&descAlignY=58\&descSize=16)" width="100%"/>
 
-  <br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2500&pause=800&color=4FD1FF&center=true&vCenter=true&width=650&lines=Hello%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=21\&duration=2500\&pause=800\&color=4FD1FF\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+I)'m+Dina+Rosita+%F0%9F%91%8B;Web+Developer+%F0%9F%92%BB;Building+Digital+Experiences+%E2%9C%A8;Code.+Create.+Innovate.+Repeat.+%F0%9F%9A%80" alt="Typing SVG"/>
 
-  <!-- Profile Badges -->
-  <img src="https://img.shields.io/badge/WEB%20DEVELOPER-0D1117?style=for-the-badge&logo=codeforces&logoColor=4FD1FF" />
-  <img src="https://img.shields.io/badge/FRONT--END%20ENTHUSIAST-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26" />
-  <img src="https://img.shields.io/badge/ALWAYS%20LEARNING-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+\<br/>
 
-  <br/><br/>
+\<a href="[https://dinarsta.github.io/](https://dinarsta.github.io/)">
+\<img src="[https://img.shields.io/badge/🌐\_PORTFOLIO-00CFFF?style=for-the-badge&logoColor=white](https://img.shields.io/badge/🌐_PORTFOLIO-00CFFF?style=for-the-badge\&logoColor=white)"/>
+\</a>
+\<a href="[https://github.com/dinarsta](https://github.com/dinarsta)">
+\<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\<a href="mailto\:rositadina816\@gmail.com">
+\<img src="[https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
 
-  <a href="https://dinarsta.github.io/">
-    <img src="https://img.shields.io/badge/%E2%9C%A8%20EXPLORE%20MY%20PORTFOLIO-4FD1FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/>
-  </a>
+\<br/>\<br/>
 
-  <br/><br/>
+\<img src="[https://komarev.com/ghpvc/?username=dinarsta&style=for-the-badge&color=6366F1&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=dinarsta\&style=for-the-badge\&color=6366F1\&label=PROFILE+VISITORS)"/>
 
-  <!-- Profile Views -->
-  <img src="https://komarev.com/ghpvc/?username=dinarsta&style=for-the-badge&color=4FD1FF&label=PROFILE+VIEWS" alt="Profile Views"/>
-
-</div>
+\</div>
 
 ---
 
-## 💫 `01 // ABOUT ME`
+## 💜 `01. ABOUT ME`
+
+\<div align="center">
+
+### ✨ A Little Introduction
+
+*Turning ideas into meaningful digital experiences.*
+
+\</div>
+
+\<table> \<tr> \<td width="55%" valign="top">
 
 ```yaml
 name: Dina Rosita
+nickname: Dina
 role: Web Developer
 location: Indonesia 🇮🇩
+
 status: Building & Learning 🚀
 
-focus:
+interests:
   - Web Development
   - Front-End Development
-  - UI/UX & Digital Experiences
+  - UI/UX Design
+  - Digital Experiences
 
 currently: Exploring new technologies
-email: rositadina816@gmail.com
 
 fun_fact: "I like iced coffee and you! ☕💙"
 ```
 
----
+\</td> \<td width="45%" valign="middle">
 
-## 🛠️ `02 // TECH ARSENAL`
+\<div align="center">
 
-<div align="center">
+\<img src="[https://skillicons.dev/icons?i=html,css,js,php,laravel,vue&theme=dark](https://skillicons.dev/icons?i=html,css,js,php,laravel,vue\&theme=dark)" />
 
-  <i>Tools and technologies I use to bring ideas to life.</i>
+\<br/>\<br/>
 
-  <br/><br/>
+**💡 My Philosophy**
 
-  **💻 Languages & Markup**
+"Keep learning, keep building, and never stop creating."
 
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,ts&theme=dark" />
+\<br/>
 
-  <br/><br/>
+\<img src="[https://img.shields.io/badge/CREATIVE-8B5CF6?style=flat-square](https://img.shields.io/badge/CREATIVE-8B5CF6?style=flat-square)"/> \<img src="[https://img.shields.io/badge/INNOVATIVE-06B6D4?style=flat-square](https://img.shields.io/badge/INNOVATIVE-06B6D4?style=flat-square)"/> \<img src="[https://img.shields.io/badge/CURIOUS-F59E0B?style=flat-square](https://img.shields.io/badge/CURIOUS-F59E0B?style=flat-square)"/>
 
-  **⚡ Frameworks & Libraries**
+\</div>
 
-  <img src="https://skillicons.dev/icons?i=laravel,vue,react,nextjs,bootstrap,tailwind&theme=dark" />
-
-  <br/><br/>
-
-  **🗄️ Database**
-
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
-
-  <br/><br/>
-
-  **🔧 Development Tools**
-
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=dark" />
-
-  <br/><br/>
-
-  **🎨 Design & CMS**
-
-  <img src="https://skillicons.dev/icons?i=figma,wordpress&theme=dark" />
-
-</div>
+\</td> \</tr> \</table>
 
 ---
 
-## 🚀 `03 // FEATURED PORTFOLIO`
+## 🚀 `02. TECH STACK`
 
-<div align="center">
+\<div align="center">
 
-  <a href="https://dinarsta.github.io/">
-    <img src="https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-4FD1FF?style=for-the-badge&logoColor=black" alt="Visit Portfolio"/>
-  </a>
+*Technologies, tools, and platforms I work with.*
 
-  <br/><br/>
+\</div>
 
-  <a href="https://github.com/dinarsta?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_PROJECTS-161B22?style=for-the-badge&logo=github&logoColor=4FD1FF" alt="Explore Projects"/>
-  </a>
+\<table> \<tr> \<th width="25%">CATEGORY\</th> \<th width="75%">TECHNOLOGIES\</th> \</tr> \<tr> \<td align="center">
 
-  <br/><br/>
+💻 **Languages**
 
-  <i>Discover my projects, experiments, and digital creations.</i>
+\</td> \<td>
 
-</div>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,php,ts&theme=dark](https://skillicons.dev/icons?i=html,css,js,php,ts\&theme=dark)"/>
+
+\</td> \</tr> \<tr> \<td align="center">
+
+⚡ **Frameworks**
+
+\</td> \<td>
+
+\<img src="[https://skillicons.dev/icons?i=laravel,vue,react,nextjs,bootstrap,tailwind&theme=dark](https://skillicons.dev/icons?i=laravel,vue,react,nextjs,bootstrap,tailwind\&theme=dark)"/>
+
+\</td> \</tr> \<tr> \<td align="center">
+
+🗄️ **Database**
+
+\</td> \<td>
+
+\<img src="[https://skillicons.dev/icons?i=mysql&theme=dark](https://skillicons.dev/icons?i=mysql\&theme=dark)"/>
+
+\</td> \</tr> \<tr> \<td align="center">
+
+🔧 **Tools**
+
+\</td> \<td>
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel\&theme=dark)"/>
+
+\</td> \</tr> \<tr> \<td align="center">
+
+🎨 **Design & CMS**
+
+\</td> \<td>
+
+\<img src="[https://skillicons.dev/icons?i=figma,wordpress&theme=dark](https://skillicons.dev/icons?i=figma,wordpress\&theme=dark)"/>
+
+\</td> \</tr> \</table>
 
 ---
 
-## 📊 `04 // GITHUB ACTIVITY`
+## 🌟 `03. WHAT I DO`
 
-<div align="center">
+\<div align="center">
 
-  <!-- GitHub Stats -->
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=dinarsta&show_icons=true&theme=tokyonight&hide_border=true&title_color=4FD1FF&icon_color=BB86FC&bg_color=0D1117" alt="GitHub Stats"/>
+\<table> \<tr> \<td align="center" width="33%">
 
-  <!-- Top Languages -->
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dinarsta&layout=compact&theme=tokyonight&hide_border=true&title_color=4FD1FF&bg_color=0D1117" alt="Top Languages"/>
+### 🎨
 
-  <br/><br/>
+**Front-End Development**
 
-  <!-- GitHub Streak -->
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=dinarsta&theme=tokyonight&hide_border=true&background=0D1117&ring=4FD1FF&fire=BB86FC&currStreakLabel=4FD1FF" alt="GitHub Streak"/>
+Creating responsive and visually appealing interfaces.
 
-</div>
+\</td> \<td align="center" width="33%">
+
+### 💻
+
+**Web Development**
+
+Building functional and user-friendly web applications.
+
+\</td> \<td align="center" width="33%">
+
+### ✨
+
+**UI/UX Experience**
+
+Exploring clean layouts and intuitive user experiences.
+
+\</td> \</tr> \</table>
+
+\</div>
 
 ---
 
-## 🐍 `05 // CONTRIBUTION SNAKE`
+## 🏆 `04. FEATURED PORTFOLIO`
 
-<div align="center">
+\<div align="center">
 
-  <img src="https://raw.githubusercontent.com/dinarsta/dinarsta/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+\<a href="[https://dinarsta.github.io/](https://dinarsta.github.io/)">
 
-</div>
+\<img src="[https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-6366F1?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
+
+\</a>
+
+\<br/>\<br/>
+
+\<a href="[https://github.com/dinarsta?tab=repositories](https://github.com/dinarsta?tab=repositories)">
+
+\<img src="[https://img.shields.io/badge/VIEW_MY_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_MY_PROJECTS-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+
+\</a>
+
+\<br/>\<br/>
+
+*Discover my projects, experiments, and digital creations.*
+
+\</div>
 
 ---
 
-## 📬 `06 // LET'S CONNECT`
+## 📊 `05. GITHUB ANALYTICS`
 
-<div align="center">
+\<div align="center">
 
-  <a href="mailto:rositadina816@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail"/>
-  </a>
+### 📈 GitHub Statistics
 
-  <a href="https://github.com/dinarsta">
-    <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=dinarsta&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=4FD1FF&icon_color=A78BFA&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=dinarsta\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=4FD1FF\&icon_color=A78BFA\&text_color=FFFFFF)" />
 
-  <a href="https://dinarsta.github.io/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=googlechrome&logoColor=4FD1FF" alt="Portfolio"/>
-  </a>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=dinarsta&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=4FD1FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=dinarsta\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=4FD1FF\&text_color=FFFFFF)" />
 
-  <br/><br/>
+\<br/>\<br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=4FD1FF&center=true&vCenter=true&width=650&lines=Thanks+for+visiting+my+profile!+%F0%9F%92%99;Let's+build+something+awesome+together!+%F0%9F%9A%80;Keep+learning.+Keep+creating.+%E2%9C%A8" alt="Footer Typing SVG"/>
+### 🔥 Contribution Streak
 
-  <br/>
+\<img width="75%" src="[https://github-readme-streak-stats.herokuapp.com/?user=dinarsta&theme=tokyonight&hide_border=true&background=0D1117&ring=4FD1FF&fire=A78BFA&currStreakLabel=4FD1FF](https://github-readme-streak-stats.herokuapp.com/?user=dinarsta\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=4FD1FF\&fire=A78BFA\&currStreakLabel=4FD1FF)"/>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4FD1FF,100:8A5CF6&height=100&section=footer" width="100%" alt="Footer"/>
+\</div>
 
-</div>
+---
+
+## 🐍 `06. CONTRIBUTION SNAKE`
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/dinarsta/dinarsta/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/dinarsta/dinarsta/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub Contribution Snake"/>
+
+\</div>
+
+---
+
+## 💌 `07. LET'S CONNECT`
+
+\<div align="center">
+
+### Let's Create Something Amazing Together! 💙
+
+\<br/>
+
+\<a href="mailto\:rositadina816\@gmail.com"> \<img src="[https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\<a href="[https://github.com/dinarsta](https://github.com/dinarsta)"> \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\<a href="[https://dinarsta.github.io/](https://dinarsta.github.io/)"> \<img src="[https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=4FD1FF&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!+%F0%9F%92%9C;Keep+learning.+Keep+creating.+%E2%9C%A8;See+you+in+the+next+project!+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=15\&duration=3000\&pause=1000\&color=4FD1FF\&center=true\&vCenter=true\&width=600\&lines=Thanks+for+visiting+my+profile!+%F0%9F%92%9C;Keep+learning.+Keep+creating.+%E2%9C%A8;See+you+in+the+next+project!+%F0%9F%9A%80)"/>
+
+\</div>
+
+\<!-- ================= FOOTER ================= -->
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:6366F1,100\:A855F7&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,50:6366F1,100\:A855F7\&height=120\&section=footer)" width="100%"/>
+
